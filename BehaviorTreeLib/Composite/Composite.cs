@@ -1,5 +1,6 @@
-using System.Collections.Generic;
 using BehaviorTreeLib.Core;
+using System;
+using System.Collections.Generic;
 
 namespace BehaviorTreeLib.Composite
 {
@@ -9,6 +10,11 @@ namespace BehaviorTreeLib.Composite
 
         public Composite AddChild(Node child)
         {
+            if (child == null)
+            {
+                throw new ArgumentNullException(nameof(child));
+            }
+
             Children.Add(child);
             return this;
         }
