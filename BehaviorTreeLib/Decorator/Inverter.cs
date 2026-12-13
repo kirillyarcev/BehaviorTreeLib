@@ -1,5 +1,5 @@
-﻿using BehaviorTreeLib.Core;
-using System;
+﻿using System;
+using BehaviorTreeLib.Core;
 
 namespace BehaviorTreeLib.Decorator
 {
