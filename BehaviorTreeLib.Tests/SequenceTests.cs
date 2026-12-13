@@ -135,13 +135,11 @@ namespace BehaviorTreeLib.Tests
         }
 
         [Fact]
-        public void AddChild_NullChild_ShouldThrowExceptionOnTick()
+        public void AddChild_NullChild_ShouldThrowException()
         {
             var sequence = new Sequence();
 
-            sequence.AddChild(null);
-
-            Assert.Throws<NullReferenceException>(() => sequence.Tick());
+            Assert.Throws<ArgumentNullException>(() => sequence.AddChild(null!));
         }
 
         private class TestNode : Node
@@ -163,3 +161,4 @@ namespace BehaviorTreeLib.Tests
         }
     }
 }
+
